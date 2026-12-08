@@ -5,7 +5,7 @@
 }
 
 body {
-    min-height: 600px;
+    min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -43,6 +43,7 @@ article {
 }
 
 .dobozok {
+    aspect-ratio: 1 / 1;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -50,11 +51,13 @@ article {
     border-radius: 10px;
 }
 
+
+
 .dobozok p {
     font-size: 56px;
     font-weight: 800;
+    color: #ffffff;
 }
-
 
 footer p {
     display: inline-block;
@@ -64,4 +67,8 @@ footer p {
     color: #2a1d00;
     font-weight: 700;
     border-radius: 1000px;
+}
+
+footer p:hover {
+    background: #e5a835;
 }
